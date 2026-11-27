@@ -83,8 +83,9 @@ def main():
     train_loader = DataLoader(datasets["train"], batch_size=cfg["batch_size"], shuffle=True,
                               num_workers=cfg["num_workers"], generator=generator,
                               drop_last=True, persistent_workers=True)
+    # persistent workers: on macOS spawning workers is slow, so don't restart them every val pass
     val_loader = DataLoader(datasets["val"], batch_size=64, shuffle=False,
-                            num_workers=cfg["num_workers"])
+                            num_workers=cfg["num_workers"], persistent_workers=True)
 
     model = build_model(pretrained=True).to(device)
     criterion = torch.nn.CrossEntropyLoss(label_smoothing=cfg["label_smoothing"])

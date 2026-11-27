@@ -14,6 +14,8 @@ BASE = {
 CONFIGS = {
     # one epoch to check the loop runs end to end and to time an epoch
     "smoke": {**BASE, "epochs": 1, "warmup_epochs": 0},
+    # fp32 baseline run
+    "full": BASE,
 }
 
 
