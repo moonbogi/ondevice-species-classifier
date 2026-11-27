@@ -1,0 +1,2 @@
+timestamp,git_hash,variant,size_mb,top1,top5,latency_p50_ms,latency_p95_ms,device,compute_unit,notes
+2026-11-27T09:32:34,50c0260,untrained_head,16.43,0.83,2.00,,,M2 MacBook Pro,mps,"split=val sanity check, expect ~0.5%"
