@@ -3,3 +3,7 @@ timestamp,git_hash,variant,size_mb,top1,top5,latency_p50_ms,latency_p95_ms,devic
 2026-11-27T10:40:18,a615334,fp32_pytorch,16.43,80.38,93.91,,,M2 MacBook Pro,mps,"split=test ckpt=checkpoints/full/best.pt best val epoch 25, config full"
 2026-11-29T23:29:53,4a742f2,fp16,8.23,80.46,94.13,,,M2 MacBook Pro,all,split=test max_logit_diff=0.4593
 2026-11-30T00:10:14,4bd0c14,int8_weights,4.31,80.34,94.05,,,M2 MacBook Pro,all,split=test max_logit_diff=0.5376
+2026-11-30T00:11:33,551eb09,prune_50_fp16,4.74,0.47,2.83,,,M2 MacBook Pro,all,split=test max_logit_diff=10.2675
+2026-11-30T00:14:38,551eb09,w8a8,4.41,0.52,2.61,,,M2 MacBook Pro,all,split=test max_logit_diff=24.9864
+2026-11-30T00:15:58,551eb09,palette_6bit,3.24,77.65,92.56,,,M2 MacBook Pro,all,split=test max_logit_diff=2.6226
+2026-11-30T00:16:57,551eb09,palette_4bit,2.24,8.35,20.35,,,M2 MacBook Pro,all,split=test max_logit_diff=10.4560
