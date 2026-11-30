@@ -2,3 +2,4 @@ timestamp,git_hash,variant,size_mb,top1,top5,latency_p50_ms,latency_p95_ms,devic
 2026-11-27T09:32:34,50c0260,untrained_head,16.43,0.83,2.00,,,M2 MacBook Pro,mps,"split=val sanity check, expect ~0.5%"
 2026-11-27T10:40:18,a615334,fp32_pytorch,16.43,80.38,93.91,,,M2 MacBook Pro,mps,"split=test ckpt=checkpoints/full/best.pt best val epoch 25, config full"
 2026-11-29T23:29:53,4a742f2,fp16,8.23,80.46,94.13,,,M2 MacBook Pro,all,split=test max_logit_diff=0.4593
+2026-11-30T00:10:14,4bd0c14,int8_weights,4.31,80.34,94.05,,,M2 MacBook Pro,all,split=test max_logit_diff=0.5376
