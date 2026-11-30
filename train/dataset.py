@@ -64,12 +64,19 @@ def build_transform(train):
             transforms.ToTensor(),
             normalize,
         ])
+    return transforms.Compose([
+        eval_resize_crop(),
+        transforms.ToTensor(),
+        normalize,
+    ])
+
+
+def eval_resize_crop():
+    # shared by pytorch eval and core ml eval so both see the exact same pixels.
     # 256 -> 224 is the usual imagenet eval ratio (crop keeps 87.5%)
     return transforms.Compose([
         transforms.Resize(256),
         transforms.CenterCrop(IMAGE_SIZE),
-        transforms.ToTensor(),
-        normalize,
     ])
 
 
